@@ -74,3 +74,4 @@ public class Calculator {
         sc.close();
     }
 }
+// pratical-1
