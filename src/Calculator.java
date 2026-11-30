@@ -1,4 +1,4 @@
-
+// Practical :01
 // Write a program to develop calculator for arithmetic operations
 
 import java.util.Scanner;
